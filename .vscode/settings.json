@@ -1,0 +1,24 @@
+{
+  "cmake.configureOnOpen": false,
+  "avrTools.mcu": "attiny13a",
+  "avrTools.port": "COM3",
+  "avrTools.programmer": "stk500v2",
+  "avrTools.baud": 19200,
+  "avrTools.fCpu": "9600000UL",
+  "avrTools.avrdudePath": "avrdude",
+  "avrTools.avrGccPath": "avr-gcc",
+  "avrTools.avrIncludePath": "",
+  "avrTools.hexFile": "${workspaceFolder}/debug/output/${workspaceFolderBasename}.hex",
+  "C_Cpp.intelliSenseEngine": "disabled",
+  "C_Cpp.errorSquiggles": "disabled",
+  "C_Cpp.default.compileCommands": "${workspaceFolder}/debug/compile_commands.json",
+  "clangd.arguments": [
+    "--query-driver=avr-gcc",
+    "--cache-dir=${workspaceFolder}/debug/.cache/clangd"
+  ],
+  "clangd.fallbackFlags": [
+    "--target=avr",
+    "-D__AVR_ATTINY13A__",
+    "-DF_CPU=9600000UL"
+  ]
+}

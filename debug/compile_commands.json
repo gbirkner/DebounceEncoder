@@ -1,0 +1,15 @@
+[
+  {
+    "directory": "c:/Users/gertb/Documents/Source/DebounceEncoder",
+    "command": "avr-gcc -mmcu=attiny13a -DF_CPU=9600000UL -D__AVR_ATTINY13A__ -Os -Wall -Wextra -c -o debug/main.o main.c",
+    "arguments": [
+      "avr-gcc",
+      "-mmcu=attiny13a",
+      "-DF_CPU=9600000UL",
+      "-D__AVR_ATTINY13A__",
+      "-Os", "-Wall", "-Wextra",
+      "-c", "-o", "debug/main.o", "main.c"
+    ],
+    "file": "c:/Users/gertb/Documents/Source/DebounceEncoder/main.c"
+  }
+]

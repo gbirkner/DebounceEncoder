@@ -1,0 +1,7 @@
+CompileFlags:
+  CompilationDatabase: debug
+  Remove: [-mmcu=*]
+  Add:
+    - --target=avr
+    - -D__AVR_ATTINY13A__
+    - -DF_CPU=9600000UL

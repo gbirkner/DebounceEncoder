@@ -1,0 +1,10 @@
+# AVR build artifacts
+/debug/*.o
+/debug/output/*.elf
+/debug/output/*.hex
+
+# VS Code local data
+.vscode/*.log
+
+# OS artifacts
+Thumbs.db
